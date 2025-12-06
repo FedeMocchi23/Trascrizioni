@@ -1,0 +1,6 @@
+langgraph
+langchain-google-genai
+watchdog
+pydub
+python-dotenv
+pypandoc
